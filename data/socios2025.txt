@@ -1,0 +1,23 @@
+SOCIOS
+# Socios del Club a 01/01/2025
+#
+1*24680135B   *Braulio*Buendia Bueno*02/02/1971*H*  140.00*0.00*
+15 * 22221111M * Nelida   * Lopez Garcia    * 10/10/1950*M*140.0*0.0*
+2*13579246C*Carmen*Cortes Cruz*03/03/1972*M* 140.00*0.00*
+8 *  55443322X*Juana*Vera Cruz*15/10/2000*M*140.00*0.00*
+ 9 * 12312312K * Martina * Valero Jurado *01/01/1995*M*140.0*0*
+10* 87654321A*Joaquin * Gomez de la Higuera* 16/02/2000*H*140.0*0.0*
+11 * 66655544K * Marina   * Gomez Seron     * 12/11/1967*M*140.0*0.0*
+ 7*44444444D* Luisa * Cantero Perez*10/12/2004*M*140.00*0.00  *
+12 * 55544422L * Ana      * Llamas Folgoso  * 22/03/1960*M*140.0*0.0*
+16 * 22221111M * Berta    * Caro Perez      * 20/10/1951*M*140.0*0.0*
+17 *35353535V  * Cesar     * Lorenzo Reche* 12/02/1987*H*140.0*0.0*
+3*11223344D*Dionisio*Durante Diaz*02/02/1970*H* 140.00 *  0.00*
+ 6 *33333333C*Francisco* Perez Gomez*12/02/2004*H* 140.00 *0.00  *
+ 4*11111111A*Juan*Martin  Martinez*03/03/1970*H* 140.00 *  0.00*
+5*22222222B*Manuela*Lopez Rubio*05/05/2000*M* 140.00 *0.00  *
+18 *46464646M  * Valentin   * Aguilar Sola* 11/04/1982*H*140.0*0.0*
+19*57575757C  * Manuel    * Rodriguez Sanchez* 09/08/1980*H*140.0*0.0*
+20*12345888B  * Josefina   * Lorenzo Moreno *05/05/1995*M*140.0*0.0*
+13 * 44433222U * Alicia   * Vacas Pinedo    * 22/03/1961*M*140.0*0.0*
+14 * 33322211V * Angela   * Espinosa Valdes * 22/03/1962*M*140.0*0.0*
